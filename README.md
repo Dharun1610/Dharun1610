@@ -25,10 +25,22 @@ Hey! I'm **Dharun**, a Computer Science student who enjoys exploring technology,
 
 ## 🚀 Featured Project
 
-### 📊 Retail Customer Analytics
-A collaborative project built with a friend, focused on the area of retail customer analytics.
+### 📊 [Retail Customer Value & Retention Analytics](https://github.com/adhithyaganesh17/retail-customer-analytics)
 
-> More project details and the repository link can be added here once the project URL is available.
+A collaborative customer analytics project built with **[@adhithyaganesh17](https://github.com/adhithyaganesh17)**.
+
+The project analyses a UK online retailer's transaction data and covers:
+
+- Customer data cleaning and exploratory data analysis (EDA)
+- RFM customer segmentation
+- Customer lifetime value (CLV) prediction
+- Cohort retention and churn analysis
+- Product, pricing, and revenue forecasting analysis
+- Streamlit dashboard and executive reporting
+
+**Highlights:** RFM segmentation, BG/NBD × Gamma-Gamma CLV modelling, and churn prediction using logistic regression.
+
+[View the project repository →](https://github.com/adhithyaganesh17/retail-customer-analytics)
 
 ## 🎯 Current Focus
 
